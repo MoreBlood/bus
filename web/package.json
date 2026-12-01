@@ -10,23 +10,23 @@
     "format": "biome format --write src"
   },
   "dependencies": {
-    "@better-auth/oauth-provider": "^1.7.7",
+    "@better-auth/oauth-provider": "^1.7.29",
     "@fontsource-variable/onest": "^5.2.0",
     "@phosphor-icons/react": "^2.1.10",
     "@radix-ui/react-icons": "^1.3.2",
     "@radix-ui/themes": "^3.2.1",
-    "@tanstack/react-query": "^5.108.0",
+    "@tanstack/react-query": "^5.108.4",
     "better-auth": "^1.7.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-router-dom": "^7.18.1"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.0.0",
-    "@types/react": "^19.1.0",
+    "@biomejs/biome": "^2.6.9",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
